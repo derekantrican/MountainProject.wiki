@@ -1,3 +1,6 @@
+### Where did this come from?
+Back in 2017 I started on the idea to create a Mountain Project bot for [/r/climbing](https://reddit.com/r/climbing) because I saw so many posts of a climbing area where most of the comments were people asking about the area (What's the grade? Where is this? etc). Since I'm a programmer by profession and hobby I decided to make one! In May, 2019 I released a "beta version" of the bot on [/r/MountainProjectBot](https://reddit.com/r/MountainProjectBot) and in July I released it on [/r/climbing](https://reddit.com/r/climbing). So if you haven't heard about it or didn't know `!MountainProject` was a thing you could do - don't worry, it's pretty new!
+
 ### How does the bot work?
 The bot looks through the [/r/climbing](https://reddit.com/r/climbing) subreddit for comments that follow the format `!MountainProject {search query}` (eg `!MountainProject Red River Gorge`). It then uses that search query to find a match against all routes and areas using a custom-built database parsed from [MountainProject.com](https://mountainproject.com). The bot then replies to the comment with a brief snippet of information on the found route or area
 
