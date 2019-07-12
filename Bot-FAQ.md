@@ -1,0 +1,15 @@
+# Bot FAQ
+
+### How does the bot work?
+The bot looks through the [/r/climbing](https://reddit.com/r/climbing) subreddit for comments that follow the format `!MountainProject {search query}` (eg `!MountainProject Red River Gorge`). It then uses that search query to find a match against all routes and areas using a custom-built database parsed from [MountainProject.com](https://mountainproject.com). The bot then replies to the comment with a brief snippet of information on the found route or area
+
+### Do I have to put in the route/area name *exactly*?
+No. A search for "red river" should match "Red River Gorge". When determining a match to a search query, the bot ignores spaces, letter casing, and any symbols. Sometimes this works against us (see https://github.com/derekantrican/MountainProject/issues/11)
+
+### What does the bot do in the case of multiple matches?
+If there are multiple matches to the search query, the bot returns the result with the highest "popularity". "Popularity" is currently just the page views on [MountainProject.com](https://mountainproject.com)
+
+![pageviews](https://i.imgur.com/BwHSMb5.png)
+
+### Can I add words like "route" or the name of the area (eg "Powerless, Exit 38") to better specify the result I want?
+Not yet, but I'm working on adding it! (https://github.com/derekantrican/MountainProject/issues/8) Right now, if you try to do this it will only further confuse the bot because it will try to look for those "extra parameters" in the route/area title
