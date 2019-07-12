@@ -1,5 +1,3 @@
-# Bot FAQ
-
 ### How does the bot work?
 The bot looks through the [/r/climbing](https://reddit.com/r/climbing) subreddit for comments that follow the format `!MountainProject {search query}` (eg `!MountainProject Red River Gorge`). It then uses that search query to find a match against all routes and areas using a custom-built database parsed from [MountainProject.com](https://mountainproject.com). The bot then replies to the comment with a brief snippet of information on the found route or area
 
