@@ -2,7 +2,12 @@
 Back in 2017 I started on the idea to create a Mountain Project bot for [/r/climbing](https://reddit.com/r/climbing) because I saw so many posts of a climbing area where most of the comments were people asking about the area (What's the grade? Where is this? etc). Since I'm a programmer by profession and hobby I decided to make one! In May, 2019 I released a "beta version" of the bot on [/r/MountainProjectBot](https://reddit.com/r/MountainProjectBot) and in July I released it on [/r/climbing](https://reddit.com/r/climbing). So if you haven't heard about it or didn't know `!MountainProject` was a thing you could do - don't worry, it's pretty new!
 
 ### How does the bot work?
-The bot looks through the [/r/climbing](https://reddit.com/r/climbing) subreddit for comments that follow the format `!MountainProject {search query}` (eg `!MountainProject Red River Gorge`). It then uses that search query to find a match against all routes and areas using a custom-built database parsed from [MountainProject.com](https://mountainproject.com). The bot then replies to the comment with a brief snippet of information on the found route or area
+The bot looks through the [/r/climbing](https://reddit.com/r/climbing) subreddit for comments that follow the format `!MountainProject {search query}` (eg `!MountainProject Red River Gorge`). It then uses that search query to find a match against all routes and areas using a custom-built database parsed from [MountainProject.com](https://mountainproject.com). The bot then replies to the comment with a brief snippet of information on the found route or area.
+
+The bot will also automatically apply to comments with MountainProject links with info about that route/area.
+
+### Where is the bot active?
+The bot is active on the following subreddits: [/r/climbing](https://reddit.com/r/climbing), [/r/climbingporn](https://reddit.com/r/climbingporn), [/r/bouldering](https://reddit.com/r/bouldering), [/r/socalclimbing](https://reddit.com/r/socalclimbing), [/r/climbingvids](https://reddit.com/r/climbingvids), [/r/mountainprojectbot](https://reddit.com/r/mountainprojectbot), [/r/climbergirls](https://reddit.com/r/climbergirls), [/r/iceclimbing](https://reddit.com/r/iceclimbing), [/r/rockclimbing](https://reddit.com/r/rockclimbing), and [/r/tradclimbing](https://reddit.com/r/tradclimbing). If you want to see it somewhere else, let me know!
 
 ### Do I have to put in the route/area name *exactly*?
 No. A search for "red river" should match "Red River Gorge". When determining a match to a search query, the bot ignores spaces, letter casing, and any symbols. Sometimes this works against us (see https://github.com/derekantrican/MountainProject/issues/11)
@@ -13,4 +18,7 @@ If there are multiple matches to the search query, the bot returns the result wi
 ![pageviews](https://i.imgur.com/BwHSMb5.png)
 
 ### Can I add words like "route" or the name of the area (eg "Powerless, Exit 38") to better specify the result I want?
-Not yet, but I'm working on adding it! (https://github.com/derekantrican/MountainProject/issues/8) Right now, if you try to do this it will only further confuse the bot because it will try to look for those "extra parameters" in the route/area title
+Yes....kinda! Look at https://github.com/derekantrican/MountainProject/wiki/Bot-%22Operators%22 and https://github.com/derekantrican/MountainProject/issues/8
+
+### How do I get the bot to stop replying to me when I post MountainProject links?
+Please use the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSchgbXwXMylhtbA8kXFycZenSKpCMZjmYWMZcqREl_OlCm4Ew/viewform?usp=pp_url) to request to be blacklisted by the bot. Blacklisting will not affect specific requests for the bot (usages of the `!MountainProject` keyword) - just unprompted replies.
