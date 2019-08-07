@@ -1,3 +1,15 @@
+When calling the MountainProjectBot, there are some helpful things to know about syntax.
+
+**The basics:** To call the MountainProjectBot, the very basics is to use the format `!MountainProject {search query}`. For instance: `!MountainProject Send me on my Way` or `!MountainProject Exit 38`.
+
+**Search query notes:** The search query is case-insensitive and "space/symbol-insensitve" (it doesn't matter how many spaces or non-word characters - eg punctuation - you put in the search query).
+
+**Keyword notes:** The keyword `!MountainProject` also has some flexibility. It is case-insensitive and it also does not matter if you put a space between the words or not (ie `!Mountain Project` is still valid)
+
+**Locations:** If you want to specify a location, you can use a comma (eg `!MountainProject West Ridge, Prusik Peak`) or you can use one of the following words: on/at/of/in (eg `!MountainProject West Ridge of Prusik Peak`). *The bot also doublechecks to see if the word is supposed to be there (eg `!MountainProject Send me on my way` won't confuse the bot into looking for a place called "Send me" at "my way")*. You can also specify a location using the `-location` operator (see below)
+
+## Operators
+
 Sometimes when you're calling the Mountain Project Bot, you want a very specific result. I've added some operators to the bot so you can guide the search or modify the result how you expect it to be.
 
 ### Here is what is currently supported ([more are on the way](https://github.com/derekantrican/MountainProject/issues/20)):
