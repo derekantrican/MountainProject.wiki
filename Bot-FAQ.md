@@ -4,7 +4,9 @@ Back in 2017 I started on the idea to create a Mountain Project bot for [/r/clim
 ### How does the bot work?
 The bot looks through various climbing subreddits (see below) for comments that follow the format `!MountainProject {search query}` (eg `!MountainProject Red River Gorge`) *- full notes on syntax [here](https://github.com/derekantrican/MountainProject/wiki/Bot-Syntax)*. It then uses that search query to find a match against all routes and areas using a custom-built database parsed from [MountainProject.com](https://mountainproject.com). The bot then replies to the comment with a brief snippet of information on the found route or area.
 
-The bot will also automatically apply to comments with MountainProject links with info about that route/area.
+The bot will also automatically reply to comments with MountainProject links with info about that route/area.
+
+*If you are seeing "Auto-Replies" to your post (the bot replied directly to your post, not another comment) this is part of a test to see if automatic replies are viable.*
 
 ### Where is the bot active?
 The bot is active on the following subreddits: [/r/climbing](https://reddit.com/r/climbing), [/r/climbingporn](https://reddit.com/r/climbingporn), [/r/bouldering](https://reddit.com/r/bouldering), [/r/socalclimbing](https://reddit.com/r/socalclimbing), [/r/climbingvids](https://reddit.com/r/climbingvids), [/r/mountainprojectbot](https://reddit.com/r/mountainprojectbot), [/r/climbergirls](https://reddit.com/r/climbergirls), [/r/iceclimbing](https://reddit.com/r/iceclimbing), [/r/rockclimbing](https://reddit.com/r/rockclimbing), and [/r/tradclimbing](https://reddit.com/r/tradclimbing). If you want to see it somewhere else, let me know!
