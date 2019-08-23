@@ -12,7 +12,7 @@ Back in 2017 I started on the idea to create a Mountain Project bot for [/r/clim
 The bot is active on the following subreddits: [/r/climbing](https://reddit.com/r/climbing), [/r/climbingporn](https://reddit.com/r/climbingporn), [/r/bouldering](https://reddit.com/r/bouldering), [/r/socalclimbing](https://reddit.com/r/socalclimbing), [/r/climbingvids](https://reddit.com/r/climbingvids), [/r/mountainprojectbot](https://reddit.com/r/mountainprojectbot), [/r/climbergirls](https://reddit.com/r/climbergirls), [/r/iceclimbing](https://reddit.com/r/iceclimbing), [/r/rockclimbing](https://reddit.com/r/rockclimbing), and [/r/tradclimbing](https://reddit.com/r/tradclimbing). If you want to see it somewhere else, let me know!
 
 ### Do I have to put in the route/area name *exactly*?
-No. A search for "red river" should match "Red River Gorge". When determining a match to a search query, the bot ignores spaces, letter casing, and any symbols *- full notes on syntax [here](https://github.com/derekantrican/MountainProject/wiki/Bot-Syntax)*. Sometimes this works against us (see https://github.com/derekantrican/MountainProject/issues/11)
+No. A search for "red river" should match "Red River Gorge". When determining a match to a search query, the bot ignores spaces, letter casing, and any symbols *- full notes on syntax [here](https://github.com/derekantrican/MountainProject/wiki/Bot-Syntax)*.
 
 ### What does the bot do in the case of multiple matches?
 If there are multiple matches to the search query, the bot returns the result with the highest "popularity". "Popularity" is currently just the page views on [MountainProject.com](https://mountainproject.com)
