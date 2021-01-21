@@ -22,5 +22,8 @@ If there are multiple matches to the search query, the bot returns the result wi
 ### Can I add words like "route" or the name of the area (eg "Powerless, Exit 38") to better specify the result I want?
 Yes! You can see full notes on syntax for specifying locations here: https://github.com/derekantrican/MountainProject/wiki/Bot-Syntax
 
+### What happens if I edit my comment?
+The bot monitors comments it has replied to for the next 24 hrs. If you update your comment to include additional information (eg change it from "!MountainProject Bat Cave" to "!MountainProject Bat Cave, NRG") then the bot will update its reply. If you edit your comment such that the bot no longer needs to respond (ie you remove "!MountainProject" or remove all the MountainProject links) then it will delete its reply comment.
+
 ### How do I get the bot to stop replying to me when I post MountainProject links?
 Please use the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSchgbXwXMylhtbA8kXFycZenSKpCMZjmYWMZcqREl_OlCm4Ew/viewform?usp=pp_url) to request to be blacklisted by the bot. Blacklisting will not affect specific requests for the bot (usages of the `!MountainProject` keyword) - just unprompted replies.
