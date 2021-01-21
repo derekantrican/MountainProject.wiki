@@ -7,7 +7,7 @@ This bot has a lot of good features! Here are just a few:
     - Because the bot works off of a database that is scraped from MountainProject.com, it can run even when MountainProject.com is down
 - **Requests**
     - Request keyword ("!MountainProject") is case-insensitive and allows an optional space between "mountain" and "project". This makes it easy for readers to call the bot without remembering exact casing
-    - Users can specify locations in requests allowing them to narrow down results for route names that may be very generic (eg "Bat cave")
+    - Users can specify locations in requests allowing them to narrow down results for route names that may be very generic (eg "Bat cave" may give the wrong result, but "Bat cave, NRG" will give exactly what you want)
 - **Auto-replies**
     - Post title parsing can find routes on very little information. All that is required is a partial name (where the first letter of every word is capitalized) and the rough route grade (eg "5.10" is good enough for "5.10d") OR an area name. This means that the bot's auto replies are not dependent on a route grade in the post title.
     - Every potential match is considered and filtered through highly tested and engineered filters. This means that the bot gets the most accurate reply (not just the first matching reply).
