@@ -5,6 +5,7 @@ This bot has a lot of good features! Here are just a few:
     - Multiple grades listed, making route difficulty relevant to all readers - regardless of the system they are used to
     - Multiple route types listed (even obscure types like "snow")
     - Because the bot works off of a database that is scraped from MountainProject.com, it can run even when MountainProject.com is down
+    - The bot has some allowance for nicknames such as "JTree", "NRG", "RRG", "HP40", etc
 - **Requests**
     - Request keyword ("!MountainProject") is case-insensitive and allows an optional space between "mountain" and "project". This makes it easy for readers to call the bot without remembering exact casing
     - Users can specify locations in requests allowing them to narrow down results for route names that may be very generic (eg "Bat cave" may give the wrong result, but "Bat cave, NRG" will give exactly what you want)
